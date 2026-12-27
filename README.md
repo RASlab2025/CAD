@@ -1,11 +1,12 @@
 # RASlab · 穿戴式助盲设备 CAD
 
-[最新工程 R12](https://github.com/RASlab2025/CAD/releases/tag/R12) · [所有发布版本](https://github.com/RASlab2025/CAD/releases)
+[最新工程 R13](https://github.com/RASlab2025/CAD/releases/tag/R13) · [所有发布版本](https://github.com/RASlab2025/CAD/releases)
 
 下载 Release 附件 CAD-R序号.zip。GitHub 自动生成的 Source code 仅含目录和说明。按版本分别完整解压，用 SOLIDWORKS 2024 打开清单中的总装。R1 为方案归档，R2 起含总装。R2–R9 补齐引用的共用零件。已排除锁文件、快捷方式、重复打包件和切片缓存。
 
 |版本|内容|工程包|
 |---|---|---|
+|[R13](versions/R13.md)|双长线收纳|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R13/CAD-R13.zip)|
 |[R12](versions/R12.md)|长线及磁环|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R12/CAD-R12.zip)|
 |[R11](versions/R11.md)|40Pin 直插|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R11/CAD-R11.zip)|
 |[R10](versions/R10.md)|分电板与开关|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R10/CAD-R10.zip)|
