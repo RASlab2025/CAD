@@ -1,15 +1,16 @@
 # RASlab · 穿戴式助盲设备 CAD
 
-[最新工程 R16](https://github.com/RASlab2025/CAD/releases/tag/R16) · [所有发布版本](https://github.com/RASlab2025/CAD/releases)
+[最新工程 R17](https://github.com/RASlab2025/CAD/releases/tag/R17) · [所有发布版本](https://github.com/RASlab2025/CAD/releases)
 
 下载 Release 附件 CAD-R序号.zip。GitHub 自动生成的 Source code 仅含目录和说明。按版本分别完整解压，用 SOLIDWORKS 2024 打开清单中的总装。R1 为方案归档，R2 起含总装。R2–R9 补齐引用的共用零件。已排除锁文件、快捷方式、重复打包件和切片缓存。
 
-![R16](rear.png)
+![R17](R17/R17_换电图.png)
 
-[R16 试装与改动](R16.md)
+[R17 试装与改动](R17/R17.md) · [R16 试装与改动](R16.md)
 
 |版本|内容|工程包|
 |---|---|---|
+|[R17](versions/R17.md)|双振动线束与换电|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R17/CAD-R17.zip)|
 |[R16](versions/R16.md)|换电与穿戴优化|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R16/CAD-R16.zip)|
 |[R15](versions/R15.md)|无盖八节 AA 后舱|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R15/CAD-R15.zip)|
 |[R14](versions/R14.md)|完整走线|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R14/CAD-R14.zip)|
