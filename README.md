@@ -1,15 +1,40 @@
 # RASlab · 穿戴式助盲设备 CAD
 
-[最新工程 R18](https://github.com/RASlab2025/CAD/releases/tag/R18) · [所有发布版本](https://github.com/RASlab2025/CAD/releases)
+**[下载 R19 完整工程](https://github.com/RASlab2025/CAD/releases/download/R19/CAD-R19.zip)** · [仅打印和装配](https://github.com/RASlab2025/CAD/releases/download/R19/CAD-R19-print.zip) · [10 页图文手册](R19/R19_分批打印与装配手册.pdf) · [R19 发布页](https://github.com/RASlab2025/CAD/releases/tag/R19)
 
-下载 Release 附件 CAD-R序号.zip。GitHub 自动生成的 Source code 仅含目录和说明。按版本分别完整解压，用 SOLIDWORKS 2024 打开清单中的总装。R1 为方案归档，R2 起含总装。R2–R9 补齐引用的共用零件。已排除锁文件、快捷方式、重复打包件和切片缓存。
+R19 采用右侧双铰链、左侧双卡扣和独立电池盖。日常换电只松开小盖的两颗手拧螺钉，无需拔线。检修时先断电，开至约 8° 拔电源和左振动接头，约 32° 拔右振动接头，三组分离后再开至 90°。
 
-![R18](R18/access.png)
+![R19 后舱打开姿态，线束未随动](R19/open.png)
 
-[R18 试装与改动](R18/R18.md) · [R17 试装与改动](R17/R17.md) · [R16 试装与改动](R16.md)
+## 打开装配体
+
+完整解压 **CAD-R19.zip**，用 SOLIDWORKS 2024 打开 `CAD_R19/SW/R19_T_模块化总装.SLDASM`。保留 SW 目录内全部文件。拖动后舱左边缘可在 0°～90° 之间开合。软件限位不代表实物有硬止挡，线束和卡扣模型不会自动变形。
+
+GitHub 自动生成的 Source code 包不含完整 SOLIDWORKS 工程。[工程清单与 SHA-256](versions/R19.md) · [试装说明](R19/R19.md) · [开合顺序图](R19/R19_开合顺序.png)
+
+## 两批三盘打印
+
+每行选一个 STL，按毫米、100% 比例各打一次。第一批先试轴销、卡扣和电池盒，再打印第二批。盘内已经包含成对的小件，无需重复加印。
+
+|批次|打印盘|盘内零件|PETG 估算|
+|---|---|---|---:|
+|第一批|[1A](R19/R19_分批打印/1A_B02_B27x2.stl)|主框、导线夹 ×2|88.91 g|
+|第一批|[1B](R19/R19_分批打印/1B_C01_C18_C19_C25x2.stl)|后舱、电池盖、托架、卡扣 ×2|123.70 g|
+|第二批|[2A](R19/R19_分批打印/2A_A02_A01.stl)|前盖、视觉共架|134.11 g|
+
+P2S / H2S 试切合计约 346.72 g。参考设置为 0.4 mm 喷嘴、0.20 mm 层高、4 圈墙、20% 填充、关闭自动支撑。已完成数字装配与切片检查，尚待实物验证。分电板仍为建议布局，首次装配需核对 PCB、线束和实际紧固件。
+
+[查看装配流程图](R19/R19_装配流程图.png) · [查看三盘 STL](R19/R19_分批打印)
+
+## 版本归档
+
+[所有发布版本](https://github.com/RASlab2025/CAD/releases) · [R18 独立电池仓](R18/R18.md) · [R17 振动线束](R17/R17.md) · [R16 试装](R16.md)
+
+R1 为方案归档，R2 起含总装，R2–R9 已补齐共用零件。请按版本分别解压，避免混用零件。
 
 |版本|内容|工程包|
 |---|---|---|
+|[R19](versions/R19.md)|右铰链运动配合、独立电池仓与分批打印|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R19/CAD-R19.zip)|
 |[R18](versions/R18.md)|独立电池仓|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R18/CAD-R18.zip)|
 |[R17](versions/R17.md)|双振动线束与换电|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R17/CAD-R17.zip)|
 |[R16](versions/R16.md)|换电与穿戴优化|[ZIP](https://github.com/RASlab2025/CAD/releases/download/R16/CAD-R16.zip)|
